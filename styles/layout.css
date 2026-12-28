@@ -24,6 +24,16 @@ main {
   }
 }
 
+@media (max-width: 768px) {
+  #app {
+    grid-template-columns: 100%;
+  }
+  aside {
+    display: none;
+  }
+  
+}
+
 aside {
   background-color: var(--surface-secondary);
   padding: 4rem;
